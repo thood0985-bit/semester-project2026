@@ -6,7 +6,7 @@ body {
 }
 
 .main-title {
-    color: rgb(254, 254, 255);
+    color: rgb(232, 132, 33);
     text-align: center;
 }
 
@@ -27,7 +27,7 @@ body {
 }
 
 nav {
-    background-color: rgb(47, 69, 180);
+    background-color: rgb(213, 130, 28);
     padding: 15px;
     margin-bottom: 20px;
 }
