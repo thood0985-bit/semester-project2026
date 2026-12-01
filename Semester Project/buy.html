@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buy | CampusConnectr</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header id="home">
+        <h1 class="main-title">CampusConnectr</h1>
+        <img src="logo.png" alt="CampusConnectr logo" class="logo" width="500">
+        <nav aria-label="Main navigation">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="buy.html">Buy</a></li>
+        <li><a href="sell.html">Sell</a></li>
+    </ul>
+</nav>
+    </header>
+    <main>
+        <section class="info-section">
+            <h2>Shop the Campus Marketplace</h2>
+            <p>Explore sample products below. These demonstration listings are retrieved from an external product API and are not actual listings from Lincoln students.</p>
+            <label for="listingSearch">Search listings:</label>
+            <input type="search" id="listingSearch" placeholder="Search products or categories">
+            <p id="apiStatus" class="status-message" role="status">Loading sample listings...</p>
+            <div id="listingContainer" class="card-container" aria-live="polite"></div>
+        </section>
+    </main>
+    <footer>
+        <p>Follow US On SOCIALS!</p>
+        <p>&copy; 2026 CampusConnectr</p>
+    </footer>
+    <script src="sp26.js"></script>
+</body>
+</html>
